@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-26T19:28:11+00:00",
+  "atualizado_em": "2026-11-27T19:24:02+00:00",
   "fonte": "Banco Central do Brasil",
   "janela_meses": 24,
   "amostra": false,
@@ -7,13 +7,9 @@
     "selic_meta": {
       "label": "Meta Selic",
       "valor": 13.75,
-      "data": "2026-11-26",
+      "data": "2026-11-27",
       "variacao": 0.0,
       "serie": [
-        {
-          "data": "2024-11-24",
-          "valor": 11.25
-        },
         {
           "data": "2024-11-25",
           "valor": 11.25
@@ -2941,13 +2937,17 @@
         {
           "data": "2026-11-26",
           "valor": 13.75
+        },
+        {
+          "data": "2026-11-27",
+          "valor": 13.75
         }
       ]
     },
     "cdi": {
       "label": "CDI",
       "valor": 13.65,
-      "data": "2026-11-25",
+      "data": "2026-11-26",
       "variacao": 0.0
     },
     "ipca_mes": {
@@ -3062,9 +3062,9 @@
     },
     "igpm_mes": {
       "label": "IGP-M (mês)",
-      "valor": 1.47,
-      "data": "2026-10-01",
-      "variacao": -0.1
+      "valor": 1.24,
+      "data": "2026-11-01",
+      "variacao": -0.23
     },
     "inpc_mes": {
       "label": "INPC (mês)",
@@ -3074,9 +3074,9 @@
     },
     "dolar": {
       "label": "Dólar",
-      "valor": 5.7446,
-      "data": "2026-11-26",
-      "variacao": -0.1379,
+      "valor": 5.543,
+      "data": "2026-11-27",
+      "variacao": -0.2016,
       "serie": [
         {
           "data": "2024-11-25",
@@ -5093,14 +5093,18 @@
         {
           "data": "2026-11-26",
           "valor": 5.7446
+        },
+        {
+          "data": "2026-11-27",
+          "valor": 5.543
         }
       ]
     },
     "euro": {
       "label": "Euro",
-      "valor": 6.3041,
-      "data": "2026-11-26",
-      "variacao": -0.1372,
+      "valor": 6.0646,
+      "data": "2026-11-27",
+      "variacao": -0.2395,
       "serie": [
         {
           "data": "2024-11-25",
@@ -7117,6 +7121,10 @@
         {
           "data": "2026-11-26",
           "valor": 6.3041
+        },
+        {
+          "data": "2026-11-27",
+          "valor": 6.0646
         }
       ]
     }
