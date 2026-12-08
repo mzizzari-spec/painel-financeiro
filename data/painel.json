@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T23:42:00+00:00",
+  "atualizado_em": "2026-12-08T21:50:25+00:00",
   "fonte": "Banco Central do Brasil",
   "janela_meses": 24,
   "amostra": false,
@@ -7,13 +7,9 @@
     "selic_meta": {
       "label": "Meta Selic",
       "valor": 13.75,
-      "data": "2026-12-07",
+      "data": "2026-12-08",
       "variacao": 0.0,
       "serie": [
-        {
-          "data": "2024-12-05",
-          "valor": 11.25
-        },
         {
           "data": "2024-12-06",
           "valor": 11.25
@@ -2941,13 +2937,17 @@
         {
           "data": "2026-12-07",
           "valor": 13.75
+        },
+        {
+          "data": "2026-12-08",
+          "valor": 13.75
         }
       ]
     },
     "cdi": {
       "label": "CDI",
       "valor": 13.65,
-      "data": "2026-12-04",
+      "data": "2026-12-07",
       "variacao": 0.0
     },
     "ipca_mes": {
@@ -3070,14 +3070,10 @@
     },
     "dolar": {
       "label": "Dólar",
-      "valor": 5.6706,
-      "data": "2026-12-07",
-      "variacao": -0.0228,
+      "valor": 5.7726,
+      "data": "2026-12-08",
+      "variacao": 0.102,
       "serie": [
-        {
-          "data": "2024-12-05",
-          "valor": 5.9849
-        },
         {
           "data": "2024-12-06",
           "valor": 6.0293
@@ -5085,19 +5081,19 @@
         {
           "data": "2026-12-07",
           "valor": 5.6706
+        },
+        {
+          "data": "2026-12-08",
+          "valor": 5.7726
         }
       ]
     },
     "euro": {
       "label": "Euro",
-      "valor": 6.1617,
-      "data": "2026-12-07",
-      "variacao": -0.0111,
+      "valor": 6.2783,
+      "data": "2026-12-08",
+      "variacao": 0.1166,
       "serie": [
-        {
-          "data": "2024-12-05",
-          "valor": 6.3278
-        },
         {
           "data": "2024-12-06",
           "valor": 6.37
@@ -7105,6 +7101,10 @@
         {
           "data": "2026-12-07",
           "valor": 6.1617
+        },
+        {
+          "data": "2026-12-08",
+          "valor": 6.2783
         }
       ]
     }
