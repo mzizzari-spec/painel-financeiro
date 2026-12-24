@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T17:08:16+00:00",
+  "atualizado_em": "2026-12-24T17:07:30+00:00",
   "fonte": "Banco Central do Brasil",
   "janela_meses": 24,
   "amostra": false,
@@ -7,13 +7,9 @@
     "selic_meta": {
       "label": "Meta Selic",
       "valor": 13.75,
-      "data": "2026-12-23",
+      "data": "2026-12-24",
       "variacao": 0.0,
       "serie": [
-        {
-          "data": "2024-12-21",
-          "valor": 12.25
-        },
         {
           "data": "2024-12-22",
           "valor": 12.25
@@ -2941,13 +2937,17 @@
         {
           "data": "2026-12-23",
           "valor": 13.75
+        },
+        {
+          "data": "2026-12-24",
+          "valor": 13.75
         }
       ]
     },
     "cdi": {
       "label": "CDI",
       "valor": 13.65,
-      "data": "2026-12-22",
+      "data": "2026-12-23",
       "variacao": 0.0
     },
     "ipca_mes": {
@@ -3074,9 +3074,9 @@
     },
     "dolar": {
       "label": "Dólar",
-      "valor": 5.6568,
-      "data": "2026-12-23",
-      "variacao": -0.0067,
+      "valor": 5.6779,
+      "data": "2026-12-24",
+      "variacao": 0.0211,
       "serie": [
         {
           "data": "2024-12-23",
@@ -5089,14 +5089,18 @@
         {
           "data": "2026-12-23",
           "valor": 5.6568
+        },
+        {
+          "data": "2026-12-24",
+          "valor": 5.6779
         }
       ]
     },
     "euro": {
       "label": "Euro",
-      "valor": 6.0358,
-      "data": "2026-12-23",
-      "variacao": -0.0264,
+      "valor": 6.0765,
+      "data": "2026-12-24",
+      "variacao": 0.0407,
       "serie": [
         {
           "data": "2024-12-23",
@@ -7109,6 +7113,10 @@
         {
           "data": "2026-12-23",
           "valor": 6.0358
+        },
+        {
+          "data": "2026-12-24",
+          "valor": 6.0765
         }
       ]
     }
