@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T17:07:30+00:00",
+  "atualizado_em": "2026-12-25T17:09:05+00:00",
   "fonte": "Banco Central do Brasil",
   "janela_meses": 24,
   "amostra": false,
@@ -7,13 +7,9 @@
     "selic_meta": {
       "label": "Meta Selic",
       "valor": 13.75,
-      "data": "2026-12-24",
+      "data": "2026-12-25",
       "variacao": 0.0,
       "serie": [
-        {
-          "data": "2024-12-22",
-          "valor": 12.25
-        },
         {
           "data": "2024-12-23",
           "valor": 12.25
@@ -2940,6 +2936,10 @@
         },
         {
           "data": "2026-12-24",
+          "valor": 13.75
+        },
+        {
+          "data": "2026-12-25",
           "valor": 13.75
         }
       ]
